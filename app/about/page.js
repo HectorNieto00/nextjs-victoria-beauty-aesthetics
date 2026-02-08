@@ -43,19 +43,10 @@ export default function AboutPage() {
       {/* Founder Section */}
       <section className="flex flex-col md:flex-row items-center gap-10">
         {/* Images */}
-        <div className="flex flex-row items-center md:items-start md:flex-1 gap-6">
+        <div className="flex flex-col md:flex-row items-center md:items-start md:flex-1 gap-6">
           <div className="w-64 md:w-72 lg:w-80 relative">
             <Image
               src="/images/jess.jpeg"
-              alt="Jessica Miranda - Founder"
-              width={400}
-              height={600}
-              className="rounded-2xl shadow-lg"
-            />
-          </div>
-          <div className="w-64 md:w-72 lg:w-80 relative">
-            <Image
-              src="/images/je.jpeg"
               alt="Jessica Miranda - Founder"
               width={400}
               height={600}
