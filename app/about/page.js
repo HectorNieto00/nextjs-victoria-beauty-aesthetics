@@ -29,13 +29,14 @@ export default function AboutPage() {
           </p>
         </div>
 
-        <div className="flex-1 relative w-full h-80 md:h-96 rounded-2xl shadow-lg overflow-hidden order-1 md:order-2">
+        <div className="relative w-full md:w-1/2 h-[320px] md:h-96 rounded-2xl shadow-lg overflow-hidden order-1 md:order-2">
           <Image
             src="/images/business.png"
             alt="Victoria Beauty and Aesthetics"
-            layout="fill"
-            objectFit="cover"
-            className="rounded-2xl"
+            fill
+            className="object-cover object-center rounded-2xl"
+            sizes="(max-width: 768px) 100vw, 50vw"
+            priority
           />
         </div>
       </section>
